@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Minecraft dev runs
+run/
+logs/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Secrets and local config
+.env
+.env.*
+*.local.json
+.claude/settings.local.json
