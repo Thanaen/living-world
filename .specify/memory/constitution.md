@@ -108,7 +108,8 @@ cas limites ; sans garde-fous ni tests, il finit coincé.
 
 - **Plateforme** : Minecraft Java Edition avec Fabric (Fabric Loader, Fabric API, Loom, Gradle).
   Une seule version de Minecraft est prise en charge à la fois : la dernière version stable.
-  Point de départ : Minecraft 26.4, Java 25, Fabric Loader 0.20.x, Loom 1.19, Gradle 9.8.
+  Le premier plan choisit les numéros de version exacts, puis la configuration Gradle du projet
+  les fixe ; ils ne sont pas répétés ici.
 - **LLM** : le fournisseur, le modèle et la clé sont des réglages du serveur. Aucune clé n'est
   jamais écrite dans le dépôt.
 - **Langues** : le code, les identifiants et les messages de commit sont en anglais. Les
@@ -131,4 +132,4 @@ cas limites ; sans garde-fous ni tests, il finit coincé.
 - Versionnement : MAJEUR pour le retrait ou la redéfinition d'un principe, MINEUR pour l'ajout
   d'un principe ou d'une section, CORRECTIF pour une clarification.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-19 | **Last Amended**: 2026-12-19
+**Version**: 1.0.1 | **Ratified**: 2026-12-19 | **Last Amended**: 2026-12-22
